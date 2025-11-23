@@ -1,0 +1,15 @@
+home page görüntülenecekler için toggle sistem ekle admin tarafına katalog ve categorypage tarafından mantığı ayarla
+
+bütün itemler için uploads folderinde folderler oluştur her resim kendine ait yerlerde tutulsun
+
+ilerleyen aşamada liste mantığını getir
+
+müzik kategorisi oluşturulacak
+bütün elimdeki müzikler yüklenecek
+Albüm mantığı oturtulacak
+düzgün bir şekilde görüntülenecek
+arama kısmına biraz özen gösterilecek yani birebir bir arama değil fuzzy arama yapılacak 
+
+Notlar sayfası da oluştur istediğim zaman not almak istiyorum bu kategorilr ile alakalı falan
+
+<<<<<<<<kodların için bir documentation hazırla>>>>>>>>>>>>>>>>>>>>>>>

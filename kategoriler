@@ -1,0 +1,29 @@
+Anime: İsim,Özet,Bölüm sayısı,stüdyo,tür,Myanimelist Puanı,statüsü,Yayın yılı,puanım,Yorum,etiket
+Manga: İsim,Özet,bölüm sayısı,mangaka,tür,Puanım,statüsü,Yorum,etiket
+Film: isim,özet,Tipi,Tür,Yönetmen,oyuncular,yapım Yılı,imdb puanı,puanım,Yorum,etiket
+Dizi: İsim,özet,sezon sayısı,Bölüm sayısı,Tür,Statüsü,Imdb puanı,puanım,Yorum,etiket
+Novel: İsim,özet,Bölüm sayısı,Ülke,Tür,Statüsü,Tag,Puanım,Yorum,etiket
+Kitap: İsim,özet,yazar,yayınevi,tür,Yayın tarihi,1000 kitap puanı,Puanım,Yorum,etiket
+
+Türler:
+Anime: Aksiyon,Askeri,Bilim kurgu,büyü,Doğaüstü güçler,Dram,ecchi,fantastik,Gerilim,gizem,harem,Komedi,korku,mecha,müzik,Okul,oyun,parodi,
+Polisiye,psikolojik,romantizim,Spor,tarihi,uzay,Yaşamdan kesitler,yuri,yaoi,isekai
+Etiket: İzlendi,İndirildi,İzlenecek,yarım bırakıldı,Boş
+
+Manga: Aksiyon,Bilim kurgu,büyü,Doğaüstü güçler,Dram,fantastik,Gerilim,gizem,harem,Komedi,korku,mecha,müzik,Okul,oyun,parodi,
+Polisiye,psikolojik,romantizim,Spor,tarihi,uzay,Yaşamdan kesitler,yuri,yaoi,isekai
+Etiket: okundu,indirildi,okunacak,yarım bırakıldı,boş
+
+Film: Aile,animasyon,bilim kurgu,fantastik,gizem,komedi,macera,polisiye,romantik,suç,aksiyon,belgesel,dram,gerilim,korku,psikolojik,yerli
+Etiket: İzlendi,İndirildi,İzlenecek,yarım bırakıldı,Boş
+
+Dizi: Mini dizi, Aile,animasyon,bilim kurgu,fantastik,gizem,komedi,macera,polisiye,romantik,suç,aksiyon,belgesel,dram,gerilim,korku,psikolojik,yerli
+Etiket: İzlendi,İndirildi,İzlenecek,yarım bırakıldı,Boş
+
+Novel: Xuanhan,wuxia,xianxia,Aksiyon,macera,komedi,dram,Batılı,Fantastik,Oyun,Harem,Tarihi,korku,isekai,reenkarnasyon,
+Büyü,Dövüş sanatları,yetişkin,mecha,askeri,modern yaşam,gizem,psikolojik,Romantik,okul hayatı,Bilim kurgu,spor,
+doğaüstü,sistem,gerilim,trajedi,video oyunu,savaş,yaoi,yuri
+Etiket: okundu,indirildi,okunacak,yarım bırakıldı,boş
+
+Kitap: Roman,Çizgi roman,manga,Dergi,Polisiye,fantastik,tarih,mitoloji
+Etiket: Elimdekiler,Alınacaklar,Okundu,Okunacak,Boş
